@@ -2,11 +2,13 @@
 
 *From paper to editable Bézier paths*
 
-## What we’re exploring
+**Thierry Charbonnel**
+
+## What I’m exploring
 
 Move one arm of a traced crossing. Which other arm should follow? Two traces can match the same sketch and give different answers.
 
-B-Path is an early study of how AI could help turn sketches, handwriting, and glyphs into editable Bézier paths that reflect the artist’s intent. We’re starting with the choices an edit exposes. Where should a curve stay smooth? Which route should a stroke take through a crossing? Which points should move together? Research on sketch connectivity and single-line vectorization gives us ways to describe these ambiguities. [[6]](#ref-connectivity) [[7]](#ref-single-line)
+B-Path is my early study of how AI could help turn sketches, handwriting, and glyphs into editable Bézier paths that reflect the artist’s intent. I’m starting with the choices an edit exposes. Where should a curve stay smooth? Which route should a stroke take through a crossing? Which points should move together? Research on sketch connectivity and single-line vectorization gives me a vocabulary for those ambiguities. [[6]](#ref-connectivity) [[7]](#ref-single-line)
 
 How to train an AI system to infer those choices is still open.
 
@@ -14,7 +16,7 @@ How to train an AI system to infer those choices is still open.
 
 ## A taxonomy of segments and curves
 
-A **segment** is one span of a path. Its definition tells us what can be edited directly. The shape of the span tells us what the artist may want to preserve.
+A **segment** is one span of a path. Its definition determines what can be edited directly. Its shape can reveal what the artist may want to preserve.
 
 | Segment | What defines it | Where it fits |
 |---|---|---|
@@ -57,9 +59,9 @@ The trace should serve the next edit. In handwriting, a centerline should follow
 
 ### Related experiments
 
-**Bryan.** Jon Hicks based the typeface on his father’s handwriting. In a related experiment, we’re exploring how a real pen could redraw those letters along editable centerlines while keeping the character of the handwriting. [[17]](#ref-bryan)
+**Bryan.** Jon Hicks based the typeface on his father’s handwriting. In a related experiment, I’m exploring how a real pen could redraw those letters along editable centerlines while keeping the character of the handwriting. [[17]](#ref-bryan)
 
-**BezTrace.** Our glyph and symbol tracer gives us a way to study the outline itself. We’re looking at how few anchors a curve needs, where to put them, and which should remain corners so a designer can reshape the outline without losing its character. [[18]](#ref-beztrace)
+**BezTrace.** I use this glyph and symbol tracer to study the outline itself. I’m looking at how few anchors a curve needs, where to put them, and which should remain corners so a designer can reshape the outline without losing its character. [[18]](#ref-beztrace)
 
 ## A first look at the data
 
@@ -113,7 +115,7 @@ SVG can preserve positions, control points, and closure as exported. It leaves e
 
 ## Consultation
 
-We are looking for examples from people who draw, letter, or design type. A small crop of a sketch and a short description of what you would want to edit are enough to discuss a case.
+I’m looking for examples from people who draw, letter, or design type. A small crop of a sketch and a short description of what you would want to edit are enough to discuss a case.
 
 - **Corner or smooth join?** Point to a place where keeping or removing a kink would change the drawing.
 - **Landing or gap?** Say whether a nearby tip should join the line and whether it should move with the line.
