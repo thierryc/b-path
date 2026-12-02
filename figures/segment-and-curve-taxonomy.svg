@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 404" role="img" aria-labelledby="segment-taxonomy-title segment-taxonomy-description" font-family="'Source Sans 3', Arial, sans-serif" fill="#161616">
+  <title id="segment-taxonomy-title">Four segment types and two features inside a curve</title>
+  <desc id="segment-taxonomy-description">A line has two endpoints. A quadratic Bézier has one off-curve control, and a cubic has two. An elliptical arc follows part of an ellipse. A rounded return has a marked rightmost point with a vertical tangent. An S-bend has a marked inflection where the curve changes the direction of its bend.</desc>
+  <rect data-paper="" width="100%" height="100%" fill="#fff"/>
+  <path data-grid="" d="M300 16V338 M600 16V338 M18 177H882 M18 354H882" fill="none" stroke="#c8c8c8"/>
+
+  <g data-panel="line">
+    <text x="24" y="35" font-size="25" font-weight="600">Line</text>
+    <path d="M50 115L248 64" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M46 111h8v8h-8z M244 60h8v8h-8z" fill="#1243ed"/>
+    <text x="24" y="153" font-size="19" fill="#555">Two endpoints</text>
+  </g>
+
+  <g data-panel="quadratic" transform="translate(300 0)">
+    <text x="24" y="35" font-size="25" font-weight="600">Quadratic Bézier</text>
+    <path d="M50 116L150 53L250 116" fill="none" stroke="#929292" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M50 116Q150 53 250 116" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M46 112h8v8h-8z M246 112h8v8h-8z" fill="#1243ed"/>
+    <circle cx="150" cy="53" r="5" fill="#fff" stroke="#1243ed" stroke-width="2.3"/>
+    <text x="24" y="153" font-size="19" fill="#555">One off-curve control</text>
+  </g>
+
+  <g data-panel="cubic" transform="translate(600 0)">
+    <text x="24" y="35" font-size="25" font-weight="600">Cubic Bézier</text>
+    <path d="M47 122L88 58 M189 51L252 97" fill="none" stroke="#929292" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M47 122C88 58 189 51 252 97" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M43 118h8v8h-8z M248 93h8v8h-8z" fill="#1243ed"/>
+    <g fill="#fff" stroke="#1243ed" stroke-width="2.3">
+      <circle cx="88" cy="58" r="5"/>
+      <circle cx="189" cy="51" r="5"/>
+    </g>
+    <text x="24" y="153" font-size="19" fill="#555">Two off-curve controls</text>
+  </g>
+
+  <g data-panel="arc" transform="translate(0 177)">
+    <text x="24" y="35" font-size="25" font-weight="600">Elliptical arc</text>
+    <ellipse cx="150" cy="89" rx="100" ry="34" fill="none" stroke="#929292" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M50 89H250 M150 55V123" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+    <path d="M50 89A100 34 0 0 1 250 89" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M46 85h8v8h-8z M246 85h8v8h-8z" fill="#1243ed"/>
+    <text x="24" y="153" font-size="19" fill="#555">Part of an ellipse</text>
+  </g>
+
+  <g data-panel="extremum" transform="translate(300 177)">
+    <text x="24" y="35" font-size="25" font-weight="600">Extremum</text>
+    <path d="M196 50V131" fill="none" stroke="#929292" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M61 60C241 60 241 121 61 121" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M57 56h8v8h-8z M57 117h8v8h-8z" fill="#1243ed"/>
+    <path d="M196 84.5l6 6-6 6-6-6z" fill="#1243ed"/>
+    <text x="24" y="153" font-size="19" fill="#555">Rightmost point of a turn</text>
+  </g>
+
+  <g data-panel="inflection" transform="translate(600 177)">
+    <text x="24" y="35" font-size="25" font-weight="600">Inflection</text>
+    <path d="M148 52V118" fill="none" stroke="#929292" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M47 118C118 118 178 52 249 52" fill="none" stroke="#161616" stroke-width="3.5"/>
+    <path d="M43 114h8v8h-8z M245 48h8v8h-8z" fill="#1243ed"/>
+    <path d="M148 79l6 6-6 6-6-6z" fill="#1243ed"/>
+    <text x="24" y="153" font-size="19" fill="#555">Curvature changes sign</text>
+  </g>
+
+  <g data-key="" transform="translate(0 354)" font-size="19" fill="#555">
+    <path d="M25 22h8v8h-8z" fill="#1243ed"/>
+    <text x="43" y="32">Endpoint</text>
+    <circle cx="153" cy="26" r="5" fill="#fff" stroke="#1243ed" stroke-width="2.3"/>
+    <text x="167" y="32">Off-curve control</text>
+    <path d="M336 20l6 6-6 6-6-6z" fill="#1243ed"/>
+    <text x="351" y="32">Feature on the curve</text>
+  </g>
+</svg>
